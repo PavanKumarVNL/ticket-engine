@@ -1,0 +1,58 @@
+[
+  {
+    "ticket_id": "T101",
+    "user": { "user_id": "U101", "user_type": "Driver" },
+    "issue": { "category": "Payment", "amount": 3500, " ": "Incorrect fare deduction" },
+    "history": { "previous_contacts": 4, "unresolved_hours": 3 },
+    "status": "Open"
+  },
+  {
+    "ticket_id": "T102",
+    "user": { "user_id": "U102", "user_type": "Rider" },
+    "issue": { "category": "Trip", "amount": 0, "description": "Trip completed, wrong route charged" },
+    "history": { "previous_contacts": 1, "unresolved_hours": 1 },
+    "status": "Open"
+  },
+  {
+    "ticket_id": "T103",
+    "user": { "user_id": "U103", "user_type": "Driver" },
+    "issue": { "category": "Safety", "amount": 0, "description": "Rider behaved aggressively" },
+    "history": { "previous_contacts": 0, "unresolved_hours": 0 },
+    "status": "Open"
+  },
+  {
+    "ticket_id": "T104",
+    "user": { "user_id": "U104", "user_type": "Rider" },
+    "issue": { "category": "Technical", "amount": 0, "description": "App crashes on launch" },
+    "history": { "previous_contacts": 2, "unresolved_hours": 5 },
+    "status": "Open"
+  },
+  {
+    "ticket_id": "T105",
+    "user": { "user_id": "U105", "user_type": "Driver" },
+    "issue": { "category": "Account", "amount": 0, "description": "Cannot log in" },
+    "history": { "previous_contacts": 1, "unresolved_hours": 3 },
+    "status": "Open"
+  },
+  {
+    "ticket_id": "T106",
+    "user": null,
+    "issue": { "category": "Payment", "amount": 1200, "description": "Refund not received" },
+    "history": { "previous_contacts": 1, "unresolved_hours": 2 },
+    "status": "Open"
+  },
+  {
+    "ticket_id": "T107",
+    "user": { "user_id": "U107", "user_type": "Rider" },
+    "issue": { "amount": 500, "description": "Something is wrong" },
+    "history": { "previous_contacts": 0, "unresolved_hours": 0 },
+    "status": "Open"
+  },
+  {
+    "ticket_id": "T101",
+    "user": { "user_id": "U101", "user_type": "Driver" },
+    "issue": { "category": "Payment", "amount": 3500, "description": "Incorrect fare deduction" },
+    "history": { "previous_contacts": 4, "unresolved_hours": 3 },
+    "status": "Open"
+  }
+]

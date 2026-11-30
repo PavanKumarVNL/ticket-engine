@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "scripts": {
+    "test": "node tests/runTests.js"
+  }
+}
